@@ -10,9 +10,9 @@
     "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-v1.0.3/shamaa-v1.0.3.apk"
   },
   "shamaa_native": {
-    "versionCode": 19,
-    "versionName": "0.13.0",
-    "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/shamaa-0.13.0.apk",
-    "note": "معاينات، كشف حساب الحجز، اشتراكي ومشاهدات القاعة"
+    "versionCode": 20,
+    "versionName": "0.14.0",
+    "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/shamaa-0.14.0.apk",
+    "note": "غلاف القاعة، إيصال مشارك، اشتراكي، معاينات، تقييمات، مراجعة الطلب، طلب حذف الحساب"
   }
 }
