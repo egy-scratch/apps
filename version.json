@@ -1,0 +1,12 @@
+{
+  "mishgal": {
+    "versionCode": 4,
+    "versionName": "1.0.3",
+    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/mishgal-v1.0.3/mishgal-v1.0.3.apk"
+  },
+  "shamaa": {
+    "versionCode": 4,
+    "versionName": "1.0.3",
+    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-v1.0.3/shamaa-v1.0.3.apk"
+  }
+}
