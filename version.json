@@ -10,9 +10,9 @@
     "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-v1.0.3/shamaa-v1.0.3.apk"
   },
   "shamaa_native": {
-    "versionCode": 7,
-    "versionName": "0.3.0",
-    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-native-v0.3.0/shamaa-native-0.3.0.apk",
-    "note": "Kotlin: الرئيسية، القاعات، التفاصيل، الحجز، الدخول بجوجل"
+    "versionCode": 8,
+    "versionName": "0.4.0",
+    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-native-v0.4.0/shamaa-native-0.4.0.apk",
+    "note": "اختيار البنود بالعدد وحساب العربون"
   }
 }
