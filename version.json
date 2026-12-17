@@ -10,9 +10,9 @@
     "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-v1.0.3/shamaa-v1.0.3.apk"
   },
   "shamaa_native": {
-    "versionCode": 10,
-    "versionName": "0.6.0",
-    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-native-v0.6.0/shamaa-native-0.6.0.apk",
-    "note": "الإشعارات وتنبيه الموبايل"
+    "versionCode": 11,
+    "versionName": "0.7.0",
+    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-native-v0.7.0/shamaa-native-0.7.0.apk",
+    "note": "صور القاعات والتوضيحية"
   }
 }
