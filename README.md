@@ -4,8 +4,8 @@
 
 | التطبيق | النسخة | تحميل |
 | --- | --- | --- |
-| **المشغل** (متجر الورشة) | 1.0.2 | [mishgal-v1.0.2.apk](https://github.com/egy-scratch/apps/releases/download/mishgal-v1.0.2/mishgal-v1.0.2.apk) |
-| **شمعة** (حجوزات قاعات الفرح) | 1.0.2 | [shamaa-v1.0.2.apk](https://github.com/egy-scratch/apps/releases/download/shamaa-v1.0.2/shamaa-v1.0.2.apk) |
+| **المشغل** (متجر الورشة) | 1.0.3 | [mishgal-v1.0.3.apk](https://github.com/egy-scratch/apps/releases/download/mishgal-v1.0.3/mishgal-v1.0.3.apk) |
+| **شمعة** (حجوزات قاعات الفرح) | 1.0.3 | [shamaa-v1.0.3.apk](https://github.com/egy-scratch/apps/releases/download/shamaa-v1.0.3/shamaa-v1.0.3.apk) |
 
 كل تطبيق غلاف خفيف حوالين موقعه:
 
