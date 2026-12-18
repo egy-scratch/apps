@@ -16,9 +16,9 @@
   "note": "الطلب بقى بيتعمل من السيرفر (create_request) والإجمالي والعربون بيتحسبوا من أسعار القاعة، كارت الطلب بيعرض «السعر بيتأكد من القاعة» لحد ما الأرقام تجي، بروفايل كامل، طلباتي والإشعارات بحالة فاضية واحدة، وقت الإشعار «قبل ٣ ساعات»، وكروت بارتفاع موحد."
  },
  "mishgal_store": {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/mishgal-1.0.7.apk",
-  "note": "إدارة العروض من الموبايل، تواريخ وأرقام عربية معزولة bidi، عنوان ووصف العرض في الكارت، وصفحة دخول كاملة."
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/mishgal-1.0.6.apk",
+  "note": "إدارة العروض من الموبايل، تواريخ عربية، عنوان ووصف العرض في الكارت، وصفحة دخول كاملة."
  }
 }
