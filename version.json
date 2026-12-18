@@ -10,10 +10,10 @@
     "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-v1.0.3/shamaa-v1.0.3.apk"
   },
   "shamaa_native": {
-    "versionCode": 24,
-    "versionName": "0.16.1",
-    "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/shamaa-0.16.1.apk",
-    "note": "عارض صور كامل (تكبير وسحب وتقليب وإغلاق بالسحب)، بانل الرسايل فوق الصفحة بدل التنقل، وميزانية الفرح بالمحجوز والمدفوع والفاضل."
+    "versionCode": 25,
+    "versionName": "0.16.2",
+    "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/shamaa-0.16.2.apk",
+    "note": "عارض صور كامل، بانل الرسايل فوق الصفحة، وميزانية الفرح: خانة اختيارية في التسجيل، وبانل بالمحجوز والمدفوع والفاضل وتحذير التعدي."
   },
   "mishgal_store": {
     "versionCode": 1,
