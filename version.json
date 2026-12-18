@@ -1,24 +1,24 @@
 {
-  "mishgal": {
-    "versionCode": 4,
-    "versionName": "1.0.3",
-    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/mishgal-v1.0.3/mishgal-v1.0.3.apk"
-  },
-  "shamaa": {
-    "versionCode": 4,
-    "versionName": "1.0.3",
-    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-v1.0.3/shamaa-v1.0.3.apk"
-  },
-  "shamaa_native": {
-    "versionCode": 27,
-    "versionName": "0.16.4",
-    "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/shamaa-0.16.4.apk",
-    "note": "بروفايل كامل (تاريخ الفرح بمنتقي تاريخ، عدد الضيوف بتحقق، المدينة)، طلباتي والإشعارات بحالة فاضية واحدة في النص، وقت الإشعار بصيغة «قبل ٣ ساعات»، كروت الطلبات بارتفاع موحد، وتاب البوتوم بيتحرك مع الصفحة."
-  },
-  "mishgal_store": {
-    "versionCode": 4,
-    "versionName": "1.0.3",
-    "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/mishgal-1.0.3.apk",
-    "note": "صفحة دخول كاملة (إيميل/كلمة سر + جوجل + دخول الورشة)، طلباتي والإشعارات والعروض، واطلب فكرة جوه التطبيق."
-  }
+ "mishgal": {
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/egy-scratch/apps/releases/download/mishgal-v1.0.3/mishgal-v1.0.3.apk"
+ },
+ "shamaa": {
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-v1.0.3/shamaa-v1.0.3.apk"
+ },
+ "shamaa_native": {
+  "versionCode": 27,
+  "versionName": "0.16.4",
+  "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/shamaa-0.16.4.apk",
+  "note": "بروفايل كامل (تاريخ الفرح بمنتقي تاريخ، عدد الضيوف بتحقق، المدينة)، طلباتي والإشعارات بحالة فاضية واحدة في النص، وقت الإشعار بصيغة «قبل ٣ ساعات»، كروت الطلبات بارتفاع موحد، وتاب البوتوم بيتحرك مع الصفحة."
+ },
+ "mishgal_store": {
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/mishgal-1.0.4.apk",
+  "note": "صفحة دخول كاملة، طلباتي والإشعارات والعروض، اطلب فكرة، وريشة — مع تصحيح اتجاه سهم الرجوع في العربي."
+ }
 }
