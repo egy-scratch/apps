@@ -1,24 +1,24 @@
 {
-  "mishgal": {
-    "versionCode": 4,
-    "versionName": "1.0.3",
-    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/mishgal-v1.0.3/mishgal-v1.0.3.apk"
-  },
-  "shamaa": {
-    "versionCode": 4,
-    "versionName": "1.0.3",
-    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-v1.0.3/shamaa-v1.0.3.apk"
-  },
-  "shamaa_native": {
-    "versionCode": 28,
-    "versionName": "0.16.5",
-    "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/shamaa-0.16.5.apk",
-    "note": "الطلب بقى بيتعمل من السيرفر (create_request) والإجمالي والعربون بيتحسبوا من أسعار القاعة، كارت الطلب بيعرض «السعر بيتأكد من القاعة» لحد ما الأرقام تجي، بروفايل كامل، طلباتي والإشعارات بحالة فاضية واحدة، وقت الإشعار «قبل ٣ ساعات»، وكروت بارتفاع موحد."
-  },
-  "mishgal_store": {
-    "versionCode": 5,
-    "versionName": "1.0.4",
-    "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/mishgal-1.0.4.apk",
-    "note": "صفحة دخول كاملة، طلباتي والإشعارات والعروض، اطلب فكرة، وريشة — مع تصحيح اتجاه سهم الرجوع في العربي."
-  }
+ "mishgal": {
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/egy-scratch/apps/releases/download/mishgal-v1.0.3/mishgal-v1.0.3.apk"
+ },
+ "shamaa": {
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-v1.0.3/shamaa-v1.0.3.apk"
+ },
+ "shamaa_native": {
+  "versionCode": 28,
+  "versionName": "0.16.5",
+  "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/shamaa-0.16.5.apk",
+  "note": "الطلب بقى بيتعمل من السيرفر (create_request) والإجمالي والعربون بيتحسبوا من أسعار القاعة، كارت الطلب بيعرض «السعر بيتأكد من القاعة» لحد ما الأرقام تجي، بروفايل كامل، طلباتي والإشعارات بحالة فاضية واحدة، وقت الإشعار «قبل ٣ ساعات»، وكروت بارتفاع موحد."
+ },
+ "mishgal_store": {
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/mishgal-1.0.5.apk",
+  "note": "إدارة العروض من الموبايل للورشة (إنشاء/إيقاف/مسح)، مع صفحة الدخول الكاملة وطلباتي والإشعارات والعروض واطلب فكرة."
+ }
 }
