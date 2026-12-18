@@ -1,18 +1,24 @@
 {
-  "mishgal": {
-    "versionCode": 4,
-    "versionName": "1.0.3",
-    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/mishgal-v1.0.3/mishgal-v1.0.3.apk"
-  },
-  "shamaa": {
-    "versionCode": 4,
-    "versionName": "1.0.3",
-    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-v1.0.3/shamaa-v1.0.3.apk"
-  },
-  "shamaa_native": {
-    "versionCode": 23,
-    "versionName": "0.16.0",
-    "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/shamaa-0.16.0.apk",
-    "note": "مطابقة الموقع: فلترة وبحث محفوظ ومقارنة كاملة، شات القاعة، إيصال وتقرير بالطباعة، خدمات ووثيقة تعاقد، اختيار حساب جوجل، تابع اليوم، ومبيعات وعمولة لوحة القاعة."
-  }
+ "mishgal": {
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/egy-scratch/apps/releases/download/mishgal-v1.0.3/mishgal-v1.0.3.apk"
+ },
+ "shamaa": {
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-v1.0.3/shamaa-v1.0.3.apk"
+ },
+ "shamaa_native": {
+  "versionCode": 23,
+  "versionName": "0.16.0",
+  "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/shamaa-0.16.0.apk",
+  "note": "مطابقة الموقع: فلترة وبحث محفوظ ومقارنة كاملة، شات القاعة، إيصال وتقرير بالطباعة، خدمات ووثيقة تعاقد، اختيار حساب جوجل، تابع اليوم، ومبيعات وعمولة لوحة القاعة."
+ },
+ "mishgal_store": {
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/mishgal-1.0.0.apk",
+  "note": "أول نسخة native للمشغل: نفس صفحات الموقع والهيدر والفوتر والثيم الشتوي، سلة وطلب ودفع (استلام/إنستاباي)، دخول بجوجل، طلباتي وتفاصيل وتتبع، ريشة، وإشعارات الطلبات."
+ }
 }
