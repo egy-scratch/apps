@@ -16,9 +16,9 @@
   "note": "عارض صور كامل، بانل الرسايل فوق الصفحة، وميزانية الفرح: خانة اختيارية في التسجيل، وبانل بالمحجوز والمدفوع والفاضل وتحذير التعدي."
  },
  "mishgal_store": {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/mishgal-1.0.1.apk",
-  "note": "مطابقة الموقع: ثيم الشتا وساعة الجهاز، شرائح أنواع بتتسحب، زرار «شوف القطع» بإطار، إشعارات FCM للطلبات، وتوكن الإشعارات في حسابي."
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/mishgal-1.0.2.apk",
+  "note": "هيدر من غير تراكب على 360/390/412، ريشة بتفتح فوق نفس الصفحة، وتغييرات النصوص (عرض طلباتي / إرسال الطلب)."
  }
 }
