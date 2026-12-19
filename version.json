@@ -16,8 +16,9 @@
     "note": "شاشة دخول منضّفة (جوجل أساسي، نسيت كلمة السر على واتساب، رسالة خطأ بتقول السبب)، منتقي تاريخ بيقول أقرب يوم فاضي وليه اليوم مرفوض، زرار محادثة قابل للسحب بدوسة طويلة، وأرقام لاتينية موحّدة."
   },
   "mishgal_store": {
-    "versionCode": 11,
-    "versionName": "1.0.10",
-    "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/mishgal-1.0.10.apk"
+    "versionCode": 12,
+    "versionName": "1.0.11",
+    "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/mishgal-1.0.11.apk",
+    "note": "تقرير المبيعات (فترات وأرقام ومدفوع/مستحق وربح وأقسام)، شاشة بيانات الحساب لتغيير كلمة السر، وزينة الفصول الأربعة مرسومة في الهيرو."
   }
 }
