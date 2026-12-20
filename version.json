@@ -10,10 +10,10 @@
     "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-v1.0.3/shamaa-v1.0.3.apk"
   },
   "shamaa_native": {
-    "versionCode": 29,
-    "versionName": "0.16.6",
-    "apkUrl": "https://yrbnlwybvqqqxyippfur.supabase.co/storage/v1/object/public/app/shamaa-0.16.6.apk",
-    "note": "شاشة دخول منضّفة (جوجل أساسي، نسيت كلمة السر على واتساب، رسالة خطأ بتقول السبب)، منتقي تاريخ بيقول أقرب يوم فاضي وليه اليوم مرفوض، زرار محادثة قابل للسحب بدوسة طويلة، وأرقام لاتينية موحّدة."
+    "versionCode": 30,
+    "versionName": "0.16.7",
+    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-native-v0.16.7/shamaa-0.16.7.apk",
+    "note": "إصلاح عدم فتح التطبيق لما عمود في providers يرفض anon: احتياطي يستعلم من غير الأعمدة الناقصة، ٣ محاولات بتباعد ١/٣/٦ ثانية، timeout 30/60، عرض آخر كتالوج محفوظ فورًا، رسائل بتفرّق بين مفيش نت/السيرفر مش بيرد/الاتصال اتقطع، زرار جرّب تاني شغال، تحميل متوازي، تفصيل المحجوز لكل فئة في الميزانية، وخانة ميزانية اختيارية عند التسجيل. التوقيع بمفتاح جديد — لازم تمسح 0.16.6 وتثبت دي."
   },
   "mishgal_store": {
     "versionCode": 12,
