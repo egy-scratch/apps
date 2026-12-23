@@ -22,9 +22,9 @@
     "note": "إصلاح رسائل الفورم المخفية (الرسالة فوق زرار الإرسال + إطار أحمر + تركيز على الحقل الناقص)، شاشة «القطعة مش موجودة»، السلة بتعيد قراءة السعر والمخزون وتقول اللي اتغير، وشيل علامة الموجب من رسم الاستلام."
   },
   "shamaa_admin": {
-    "versionCode": 1,
-    "versionName": "1.0.0",
-    "apkUrl": "https://github.com/egy-scratch/shamaa-admin/releases/download/admin-v1.0.0/shamaa-admin-1.0.0.apk",
-    "note": "تطبيق شمعة الإداري (للمالك): لوحة المالك، القاعات، الطلبات، التقارير، وسجل المزوّدين. منفصل تماماً عن تطبيق العرسان."
+    "versionCode": 2,
+    "versionName": "1.0.1",
+    "apkUrl": "https://github.com/egy-scratch/shamaa-admin/releases/download/admin-v1.0.1/shamaa-admin-1.0.1.apk",
+    "note": "تطبيق شمعة الإداري (للمالك): لوحة المالك، القاعات، الطلبات، التقارير، سجل المزوّدين. تحسينات قراءة الوضعين النهاري والليلي، ومحادثة الطلب بتقرا public.messages."
   }
 }
