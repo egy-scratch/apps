@@ -10,10 +10,10 @@
     "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-v1.0.3/shamaa-v1.0.3.apk"
   },
   "shamaa_native": {
-    "versionCode": 30,
-    "versionName": "0.16.7",
-    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-native-v0.16.7/shamaa-0.16.7.apk",
-    "note": "إصلاح عدم فتح التطبيق لما عمود في providers يرفض anon: احتياطي يستعلم من غير الأعمدة الناقصة، ٣ محاولات بتباعد ١/٣/٦ ثانية، timeout 30/60، عرض آخر كتالوج محفوظ فورًا، رسائل بتفرّق بين مفيش نت/السيرفر مش بيرد/الاتصال اتقطع، زرار جرّب تاني شغال، تحميل متوازي، تفصيل المحجوز لكل فئة في الميزانية، وخانة ميزانية اختيارية عند التسجيل. التوقيع بمفتاح جديد — لازم تمسح 0.16.6 وتثبت دي."
+    "versionCode": 31,
+    "versionName": "0.17.0",
+    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-native-v0.17.0/shamaa-0.17.0.apk",
+    "note": "مطابقة الموقع: قراءة الكتالوج من provider_catalog/provider_public، قاعدة الـ٣ صور واستثناء جراند روز، استثناء القاعات التجريبية، منع القاعة اللي مش بتستقبل طلبات برسالة واضحة، وفلاتر عدد الضيوف والترتيب. تثبيت كامل — لازم مسح 0.16.7 الأول (مفتاح توقيع جديد من 0.16.7)."
   },
   "mishgal_store": {
     "versionCode": 15,
