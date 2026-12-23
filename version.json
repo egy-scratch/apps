@@ -10,10 +10,10 @@
     "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-v1.0.3/shamaa-v1.0.3.apk"
   },
   "shamaa_native": {
-    "versionCode": 32,
-    "versionName": "0.17.1",
-    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-native-v0.17.1/shamaa-0.17.1.apk",
-    "note": "إثبات العربون بالصورة من الإيصال مع عرض الصورة للطرفين (لينك موقّع ٣٠ دقيقة)، حالة الإثبات وسبب الرفض، بادج «شمعة» لرسائل الإدارة، وفلتر إشعارات الموقع (من ٢٣ ديسمبر ٢:٠٠ م + admin_*)."
+    "versionCode": 33,
+    "versionName": "0.17.2",
+    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-native-v0.17.2/shamaa-0.17.2.apk",
+    "note": "نسخة كاملة: خطة الفرح (١٣ مهمة + نسبة تقدم)، دليل الأسعار من القاعات، تأكيد قبل مسح أي بند، ولو القاعة مفيش عندها طرق تحويل بيظهر تنبيه وزرار محادثة بدل قايمة فاضية. ومعاها إثبات العربون بالصورة من 0.17.1."
   },
   "mishgal_store": {
     "versionCode": 15,
