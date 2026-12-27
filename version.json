@@ -10,10 +10,10 @@
     "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-v1.0.3/shamaa-v1.0.3.apk"
   },
   "shamaa_native": {
-    "versionCode": 35,
-    "versionName": "0.17.4",
-    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-native-v0.17.4/shamaa-0.17.4.apk",
-    "note": "نسخة كاملة: توثيق المزوّد بأوراق وحالات (مسار الرفع على بادئة uid زي سياسة الـstorage)، قاعدة الـ3 صور بتحسب الغلاف وشرط الاشتراك في الظهور، صفحة «قيد التجهيز»، بادج «موثّق»، أداة «السعر ده عادل؟»، الترتيب، وتاريخ التحويل + سبب رفض حر."
+    "versionCode": 36,
+    "versionName": "0.17.5",
+    "apkUrl": "https://github.com/egy-scratch/apps/releases/download/shamaa-native-v0.17.5/shamaa-0.17.5.apk",
+    "note": "نسخة كاملة: الإشعار بيفتح على الشات/الطلب مباشرة، زرار واتساب القاعة برسالة جاهزة، مسار رفع أوراق التوثيق uid/provider_id/kind-millis.ext زي الموقع، ومعاها توثيق المزوّد وقاعدة الـ3 صور وشرط الاشتراك وبادج موثّق وأداة السعر العادل والترتيب وتاريخ التحويل وسبب الرفض."
   },
   "mishgal_store": {
     "versionCode": 16,
